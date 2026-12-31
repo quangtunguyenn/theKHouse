@@ -1,0 +1,13 @@
+node_modules
+.next
+.env*
+*.tsbuildinfo
+next-env.d.ts
+
+# Tư liệu gốc của khách, website không dùng trực tiếp
+/Tư liệu-*/
+/326461006_*
+/favicon-the-k-house/
+
+.vercel
+*.log

@@ -1,0 +1,106 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-milk: #fffcf9;
+  --color-cream: #fff2de;
+  --color-butter: #ffdf94;
+  --color-choux: #e8a545;
+  --color-blush: #ffdde5;
+  --color-pink: #ffc2d1;
+  --color-berry: #c22a58;
+  --color-ink: #1a1311;
+  --color-cocoa: #604a43;
+  --font-display: var(--font-baloo), 'Trebuchet MS', sans-serif;
+  --font-sans: var(--font-nunito), 'Segoe UI', sans-serif;
+  --font-icing: var(--font-dancing), 'Segoe Script', cursive;
+  --radius-card: 1.75rem;
+}
+
+@layer base {
+  html { background: var(--color-milk); color: var(--color-ink); -webkit-text-size-adjust: 100%; }
+  html.lenis { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-stopped { overflow: hidden; }
+  body { font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.6; font-weight: 500; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.015em; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  main, footer { overflow-x: clip; }
+  button, summary, label, select { cursor: pointer; }
+  ::selection { background: var(--color-pink); color: var(--color-ink); }
+  :focus-visible { outline: 3px solid var(--color-berry); outline-offset: 3px; border-radius: 6px; }
+  input::placeholder, textarea::placeholder { color: #8b746c; opacity: 1; }
+}
+
+@utility wrap { width: 100%; max-width: 84rem; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 3rem); }
+@utility h-xl { font-size: clamp(2.75rem, 6.1vw, 5.6rem); line-height: 1.02; font-weight: 800; }
+@utility h-lg { font-size: clamp(2.1rem, 4.5vw, 3.9rem); line-height: 1.08; }
+@utility h-md { font-size: clamp(1.5rem, 2.5vw, 2.15rem); line-height: 1.16; }
+
+/* Viền kem bắt bông: mép lượn sóng nối hai khối màu. Đặt cuối khối, màu là màu khối trước. */
+@utility scallop {
+  --r: clamp(14px, 2.1vw, 28px);
+  height: var(--r);
+  width: 100%;
+  background: radial-gradient(circle at 50% 0, var(--edge) calc(var(--r) - 0.5px), transparent var(--r)) center top / calc(var(--r) * 2) var(--r) repeat-x;
+  position: absolute;
+  left: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+@utility btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+  min-height: 3.25rem; padding: 0.7rem 1.6rem; border-radius: 999px;
+  font-weight: 800; line-height: 1.2; text-align: center;
+  transition: background-color 0.25s, color 0.25s, box-shadow 0.25s, transform 0.25s;
+  &:active { transform: scale(0.97); }
+}
+@utility btn-ink {
+  background: var(--color-ink); color: #fff;
+  &:hover { background: var(--color-berry); }
+}
+@utility btn-line {
+  box-shadow: inset 0 0 0 2px var(--color-ink); color: var(--color-ink);
+  &:hover { background: var(--color-ink); color: #fff; }
+}
+@utility btn-butter {
+  background: var(--color-butter); color: var(--color-ink);
+  &:hover { background: #fff; }
+}
+
+@utility field {
+  width: 100%; min-height: 3.25rem; padding: 0.75rem 1rem; border-radius: 1rem;
+  background: #fff; border: 1.5px solid #d9c5bc; color: var(--color-ink); font-weight: 600;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  &:hover { border-color: #b89a8d; }
+  &:focus { outline: none; border-color: var(--color-ink); box-shadow: 0 0 0 4px var(--color-blush); }
+  &[aria-invalid='true'] { border-color: var(--color-berry); }
+}
+
+/* Trạng thái ban đầu của hero, chỉ áp dụng khi có JS để không nháy hình */
+.js .hero-cake, .js .hero-puff, .js .hero-panda { opacity: 0; }
+
+/* Chuyển động lặp mãi: để CSS chạy trên GPU, không bắt trình duyệt vẽ lại từng khung hình */
+.spin { animation: spin 90s linear infinite; will-change: rotate; }
+.sway { animation: sway 1.8s ease-in-out infinite alternate; will-change: rotate; }
+@keyframes spin { to { rotate: 360deg; } }
+@keyframes sway { to { rotate: var(--sway, 3deg); } }
+
+/* Đường link gạch chân chạy */
+.link { background: linear-gradient(currentColor, currentColor) 0 100% / 100% 2px no-repeat; padding-bottom: 2px; transition: background-size 0.35s; }
+.link:hover { background-size: 0 2px; background-position: 100% 100%; }
+
+.no-bar { scrollbar-width: none; }
+.no-bar::-webkit-scrollbar { display: none; }
+
+/* Thanh kéo số khách: đường ray kem, nút là một vòng su */
+.slider { appearance: none; width: 100%; height: 2.75rem; background: transparent; cursor: grab; }
+.slider:active { cursor: grabbing; }
+.slider::-webkit-slider-runnable-track { height: 0.9rem; border-radius: 99px; background: linear-gradient(var(--color-ink), var(--color-ink)) 0 0 / var(--v) 100% no-repeat, #fff; }
+.slider::-moz-range-track { height: 0.9rem; border-radius: 99px; background: #fff; }
+.slider::-moz-range-progress { height: 0.9rem; border-radius: 99px; background: var(--color-ink); }
+.slider::-webkit-slider-thumb { appearance: none; width: 2.5rem; height: 2.5rem; margin-top: -0.8rem; border-radius: 50%; background: var(--color-berry); border: 5px solid #fff; box-shadow: 0 6px 14px -4px rgb(80 30 30 / 0.55); }
+.slider::-moz-range-thumb { width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-berry); border: 5px solid #fff; box-shadow: 0 6px 14px -4px rgb(80 30 30 / 0.55); }
+
+/* Cốm rắc trên nền trắng sữa, để khoảng trống giữa các khối không bị trơ */
+main { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' fill='none' stroke-linecap='round' stroke-width='7'%3E%3Cg stroke='%23ffe6eb'%3E%3Cpath d='M42 66l16 9M302 38l5 18M448 214l17-6M128 300l8 16M368 452l18 2'/%3E%3C/g%3E%3Cg stroke='%23fff0cf'%3E%3Cpath d='M182 118l17-7M410 96l10 15M58 420l17 4M262 246l3 18'/%3E%3C/g%3E%3Cg stroke='%23eaf4e0'%3E%3Cpath d='M92 196l14-11M346 170l17 5M212 398l10-15M476 356l4 17'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 520px; }
