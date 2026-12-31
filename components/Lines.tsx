@@ -21,7 +21,7 @@ const float = 'transition-transform duration-700 ease-[cubic-bezier(.3,1.6,.5,1)
 
 export function Lines() {
   return (
-    <section className="wrap pt-18 md:pt-28">
+    <section className="wrap sec-top">
       <h2 data-rise className="h-lg max-w-[18ch]">Bốn kiểu bánh Khách Yêu hay tìm tới Tiệm</h2>
       <div data-pop className="mt-10 grid gap-4 md:mt-14 md:gap-5 lg:grid-cols-12">
         <Link href="/mau-banh?dong=su" className="group relative flex min-h-[34rem] flex-col overflow-hidden rounded-card bg-pink p-7 md:p-10 lg:col-span-7 lg:row-span-2">
@@ -29,7 +29,7 @@ export function Lines() {
           <p className="mt-2 max-w-[27rem]">Xếp thành ngôi nhà, trái tim, con số hay đàn heo. Mỗi chiếc su là một phần, tới lúc ăn khỏi cần cắt.</p>
           <From n={lineFrom('su')} />
           <Go>Xem các dáng bánh</Go>
-          <Pic k="cut-ngoi-nha" alt="Bánh su kem xếp hình ngôi nhà với mái là su trái tim" sizes="(min-width:1024px) 46vw, 92vw" className={`mx-auto mt-auto w-[min(100%,34rem)] translate-y-4 pt-6 drop-shadow-[0_24px_24px_rgba(150,50,80,.28)] group-hover:-translate-y-1 group-hover:-rotate-1 ${float}`} />
+          <Pic k="cut-ngoi-nha" alt="Bánh su kem xếp hình ngôi nhà với mái là su trái tim" sizes="(min-width:1024px) 46vw, 92vw" className={`mx-auto mt-auto w-[min(100%,34rem)] lg:w-[min(100%,41rem)] translate-y-4 pt-6 drop-shadow-[0_24px_24px_rgba(150,50,80,.28)] group-hover:-translate-y-1 group-hover:-rotate-1 ${float}`} />
         </Link>
 
         <Link href="/menu" className="group relative flex min-h-72 flex-col overflow-hidden rounded-card bg-butter p-7 md:p-9 lg:col-span-5">

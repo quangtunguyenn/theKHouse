@@ -92,7 +92,7 @@ export function OrderForm() {
   const aria = (k: keyof Errors) => ({ 'aria-invalid': !!errors[k], 'aria-describedby': errors[k] ? `${k}-loi` : undefined });
 
   return (
-    <section className="wrap grid items-start gap-8 pt-16 md:pt-24 lg:grid-cols-[1.45fr_1fr] lg:gap-12">
+    <section className="wrap grid items-start gap-8 sec-top lg:grid-cols-[1.45fr_1fr] lg:gap-12">
       <form ref={form} onSubmit={submit} noValidate className="rounded-[2.25rem] bg-cream p-5 py-8 md:p-10">
         <div className="grid gap-x-5 gap-y-6 sm:grid-cols-2">
           <Field id="ten" label="Tên Khách Yêu" error={errors.ten}><input id="ten" name="ten" autoComplete="name" className="field" {...aria('ten')} /></Field>
@@ -153,7 +153,7 @@ export function OrderForm() {
         )}
       </form>
 
-      <aside className="space-y-5 max-lg:order-first lg:sticky lg:top-28">
+      <aside className={`space-y-5 lg:sticky lg:top-28 ${has ? 'max-lg:order-first' : 'max-lg:hidden'}`}>
         {has && (
           <div className="rounded-[2.25rem] bg-white p-6 shadow-[0_0_0_2px_var(--color-pink)] md:p-7">
             <div className="flex items-baseline justify-between gap-4"><h2 className="h-md">Giỏ bánh</h2><button type="button" onClick={clearCart} className="font-bold text-cocoa underline underline-offset-4 hover:text-berry">Bỏ hết</button></div>

@@ -3,7 +3,7 @@ import { Clock, Mail, Phone, Pin } from './icons';
 
 export function Visit({ heading = 'Ghé Tiệm ở Phú Nhuận' }: { heading?: string }) {
   return (
-    <section className="wrap pt-18 md:pt-28">
+    <section className="wrap sec-top">
       <div className="grid overflow-hidden rounded-[2.25rem] bg-butter lg:grid-cols-[1fr_1.25fr]">
         <div className="p-7 md:p-12">
           <h2 data-rise className="h-lg">{heading}</h2>

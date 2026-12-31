@@ -31,7 +31,7 @@ export function Guests() {
   }, { dependencies: [count], scope: root });
 
   return (
-    <section ref={root} className="wrap pt-18 md:pt-28">
+    <section ref={root} className="wrap sec-top">
       <div className="grid overflow-hidden rounded-[2.25rem] bg-butter lg:grid-cols-[1fr_1.15fr]">
         <div className="p-6 py-9 md:p-12 lg:p-14">
           <h2 data-rise className="h-lg max-w-[12ch]">Bao nhiêu su thì đủ tiệc?</h2>

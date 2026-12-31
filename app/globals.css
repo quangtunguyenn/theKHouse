@@ -36,9 +36,18 @@
 @utility h-lg { font-size: clamp(2.1rem, 4.5vw, 3.9rem); line-height: 1.08; }
 @utility h-md { font-size: clamp(1.5rem, 2.5vw, 2.15rem); line-height: 1.16; }
 
+/* Khoảng cách giữa các phần: một con số dùng chung cho cả web, 72px trên điện thoại và 112px trên máy tính.
+   Phần có viền kem thì cộng thêm chiều cao viền (--r) để khoảng trống nhìn thấy vẫn bằng nhau. */
+:root { --sec: 4.5rem; --r: clamp(14px, 2.1vw, 28px); }
+@media (min-width: 48rem) { :root { --sec: 7rem; } }
+@utility sec-top { padding-top: var(--sec); }
+@utility sec-out { margin-top: var(--sec); }
+@utility sec-in-top { padding-top: calc(var(--sec) + var(--r)); }
+@utility sec-in-bottom { padding-bottom: calc(var(--sec) + var(--r)); }
+@utility scallop-room { margin-bottom: var(--r); }
+
 /* Viền kem bắt bông: mép lượn sóng nối hai khối màu. Đặt cuối khối, màu là màu khối trước. */
 @utility scallop {
-  --r: clamp(14px, 2.1vw, 28px);
   height: var(--r);
   width: 100%;
   background: radial-gradient(circle at 50% 0, var(--edge) calc(var(--r) - 0.5px), transparent var(--r)) center top / calc(var(--r) * 2) var(--r) repeat-x;

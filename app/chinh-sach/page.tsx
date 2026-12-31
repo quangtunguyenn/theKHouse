@@ -19,7 +19,7 @@ export default function Page() {
   return (
     <>
       <PageTop title="Chính sách đặt bánh" text="Những điều Tiệm và Khách Yêu cùng rõ với nhau trước khi làm bánh." puffs={['cheese', 'pink-pearl', 'mango-l']} />
-      <section className="wrap grid items-start gap-10 pt-18 md:pt-28 lg:grid-cols-[1fr_2fr] lg:gap-16">
+      <section className="wrap grid items-start gap-10 sec-top lg:grid-cols-[1fr_2fr] lg:gap-16">
         <nav aria-label="Mục lục" className="rounded-card bg-butter p-6 lg:sticky lg:top-32"><ul className="space-y-2.5">{parts.map((x) => <li key={x.id}><a href={`#${x.id}`} className="font-bold hover:text-berry">{x.h}</a></li>)}</ul></nav>
         <div className="space-y-10">{parts.map((x) => <section key={x.id} id={x.id} className="scroll-mt-28"><h2 className="h-md">{x.h}</h2>{x.p.map((t) => <p key={t} className="mt-3 max-w-[44rem] text-[1.1rem]">{t}</p>)}</section>)}
           <p className="max-w-[44rem] rounded-card bg-cream p-6">Còn điều gì chưa rõ, Khách Yêu gọi <a href={`tel:${site.phone}`} className="link font-extrabold">{site.phoneText}</a> hoặc nhắn <a href={site.zalo} target="_blank" rel="noopener noreferrer" className="link font-extrabold">Zalo của Tiệm</a>.</p>

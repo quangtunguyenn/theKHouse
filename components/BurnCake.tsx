@@ -166,7 +166,7 @@ export function BurnCake() {
   );
 
   return (
-    <section ref={root} className="relative mt-20 bg-ink text-white md:mt-28">
+    <section ref={root} className="sec-out relative bg-ink pb-[calc(var(--r)+1.75rem)] text-white">
       <div className="scallop top-0 [--edge:var(--color-milk)]" />
       {/* giữ khối đứng yên bằng sticky, đoạn trống bên dưới là quãng cuộn để bánh cháy */}
       <div className="burn-track">

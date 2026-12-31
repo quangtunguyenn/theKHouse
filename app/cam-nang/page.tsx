@@ -11,7 +11,7 @@ export default function Page() {
   return (
     <>
       <PageTop title="Cẩm nang của Tiệm" text="Những câu Khách Yêu hay hỏi trước và sau khi nhận bánh, Tiệm viết lại cho dễ tìm." puffs={['orange-r', 'heart-kiwi', 'choco-white']} />
-      <section className="wrap pt-18 md:pt-28">
+      <section className="wrap sec-top">
         <div data-pop className="grid gap-4 md:gap-5 lg:grid-cols-2"><PostCard p={a} wide /><PostCard p={b} wide /></div>
         <div data-pop className="mt-4 grid gap-4 md:mt-5 md:gap-5 lg:grid-cols-3">{rest.map((p) => <PostCard key={p.slug} p={p} />)}</div>
       </section>

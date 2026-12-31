@@ -74,7 +74,7 @@ export function Hero() {
   );
 
   return (
-    <section ref={root} className="relative z-10 bg-blush">
+    <section ref={root} className="scallop-room relative z-10 bg-blush">
       <div className="wrap grid items-center gap-x-6 gap-y-4 pt-28 pb-14 md:pt-36 lg:min-h-[min(100svh,58rem)] lg:grid-cols-[1fr_1.12fr] lg:pt-32 lg:pb-20">
         <div className="hero-copy relative z-20">
           <h1 className="h-xl max-w-[11ch]">Bánh sinh nhật xếp từ su kem</h1>

@@ -10,7 +10,7 @@ const facts = [
 
 export function Facts() {
   return (
-    <section aria-label="Về tiệm" className="wrap pt-14 md:pt-20">
+    <section aria-label="Về tiệm" className="wrap sec-top">
       <ul data-pop className="grid grid-cols-2 gap-x-4 gap-y-8 lg:grid-cols-4">
         {facts.map(({ Icon, title, text }) => (
           <li key={title} className="flex flex-col gap-3 md:flex-row md:items-center md:gap-4">

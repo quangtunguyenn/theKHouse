@@ -36,7 +36,7 @@ export function Catalogue() {
 
   const chip = (on: boolean) => `min-h-11 shrink-0 rounded-full px-4 font-bold whitespace-nowrap transition-colors md:px-5 ${on ? 'bg-ink text-white' : 'bg-blush hover:bg-pink'}`;
   return (
-    <div ref={root} className="wrap pt-16 md:pt-24">
+    <div ref={root} className="wrap sec-top">
       <div className="space-y-4">
         <div role="group" aria-label="Lọc theo dòng bánh" className="no-bar -mx-5 flex gap-2 overflow-x-auto px-5 md:mx-0 md:flex-wrap md:px-0">
           <button type="button" className={chip(!line)} aria-pressed={!line} onClick={() => set('dong', null)}>Tất cả dòng bánh</button>

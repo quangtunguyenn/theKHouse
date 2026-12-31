@@ -34,7 +34,7 @@ export function Budget() {
   }, { dependencies: [on], scope: root });
 
   return (
-    <section ref={root} className="wrap pt-18 md:pt-28">
+    <section ref={root} className="wrap sec-top">
       <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
         <h2 data-rise className="h-lg max-w-[15ch]">Khách Yêu định chi khoảng bao nhiêu?</h2>
         <p className="max-w-[25rem] text-cocoa">Giá đã gồm đế, hộp và chữ viết trên bánh. Trái cây theo mùa có thể làm giá đổi nhẹ, Tiệm báo trước khi làm.</p>

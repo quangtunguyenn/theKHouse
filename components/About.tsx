@@ -13,7 +13,7 @@ const numbers = [
 
 export function About() {
   return (
-    <section className="wrap pt-18 md:pt-28">
+    <section className="wrap sec-top">
       <div className="grid items-center gap-12 lg:grid-cols-[1.12fr_1fr] lg:gap-16">
         <div className="relative pb-[16%]">
           <div data-iris className="ml-auto w-[80%] overflow-hidden rounded-[2.25rem]"><Pic k="ke-banh-logo" alt="Sáu chiếc bánh giấy gạo xếp trên kệ có logo The K House, chờ khách tới lấy" sizes="(min-width:1024px) 42vw, 74vw" className="h-auto w-full" /></div>

@@ -11,8 +11,8 @@ export default function Page() {
   return (
     <>
       <PageTop title="Chuyện kể trên mặt bánh" text="Mỗi đơn là một lời nhắn. Đây là những dòng chữ Khách Yêu đã nhờ Tiệm viết, chép lại từ ảnh bánh thật." puffs={['face', 'heart-red', 'pink-pearl']} />
-      <section className="wrap pt-20 md:pt-28">
-        <div data-pop className="columns-1 gap-6 sm:columns-2 lg:columns-3">
+      <section className="wrap sec-top">
+        <div data-pop className="-mb-8 sm:mb-0 columns-1 gap-6 sm:columns-2 lg:columns-3">
           {notes.map((n) => (
             <figure key={n.image} className="mb-8 break-inside-avoid overflow-hidden rounded-card bg-cream">
               <Pic k={n.image} alt={n.from} sizes="(min-width:1024px) 31vw, (min-width:640px) 46vw, 92vw" className="h-auto w-full" />
@@ -25,7 +25,7 @@ export default function Page() {
           </figure>
         </div>
       </section>
-      <section className="wrap pt-16 md:pt-24">
+      <section className="wrap sec-top">
         <h2 data-rise className="h-lg mb-10 max-w-[16ch]">Các trang review viết về Tiệm</h2>
         <Press />
         <div className="mt-14 rounded-[2.25rem] bg-butter p-7 md:p-12">

@@ -3,7 +3,7 @@ import { Plus } from './icons';
 
 export function Faq() {
   return (
-    <section className="wrap grid gap-8 pt-18 md:pt-28 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
+    <section className="wrap grid gap-8 sec-top lg:grid-cols-[1fr_1.6fr] lg:gap-16">
       <h2 data-rise className="h-lg max-w-[11ch]">Khách Yêu hay hỏi</h2>
       <div className="border-b-2 border-ink">
         {faq.map((f) => (

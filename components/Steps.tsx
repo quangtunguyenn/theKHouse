@@ -33,7 +33,7 @@ export function Steps({ title = 'Đặt bánh trong bốn bước' }: { title?: 
     { scope: root },
   );
   return (
-    <section ref={root} className="wrap pt-18 md:pt-28">
+    <section ref={root} className="wrap sec-top">
       <h2 data-rise className="h-lg max-w-[16ch]">{title}</h2>
       <div className="steps-body relative mt-10 pl-16 md:mt-14 lg:pt-32 lg:pl-0">
         <svg viewBox="0 0 1200 110" preserveAspectRatio="none" className="absolute inset-x-0 top-0 hidden h-28 w-full overflow-visible lg:block" aria-hidden="true">

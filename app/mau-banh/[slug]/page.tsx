@@ -50,7 +50,7 @@ export default async function Page({ params }: Props) {
           <p className="mt-5">Muốn hỏi thêm về mẫu này? <a href={`tel:${site.phone}`} className="link inline-flex items-center gap-1.5 font-extrabold"><Phone className="size-4" />{site.phoneText}</a></p>
         </div>
       </section>
-      <section className="wrap pt-20 md:pt-28">
+      <section className="wrap sec-top">
         <h2 data-rise className="h-lg">Mẫu gần giống</h2>
         <div data-pop className="mt-8 grid grid-cols-2 items-start gap-x-3 gap-y-7 md:gap-5 lg:grid-cols-4">
           {near.map((n) => <PriceCard key={n.slug} c={n} sizes="(min-width:1024px) 24vw, 46vw" />)}

@@ -19,7 +19,7 @@ export default function Page() {
     <>
       <PageTop title="Menu và bảng giá" text="Su lẻ, hộp quà, bánh sinh nhật và đồ uống. Món nào cũng ghi giá, Khách Yêu bấm dấu cộng để bỏ vào giỏ." puffs={['orange-r', 'spiral', 'almond-l']} />
 
-      <section className="wrap pt-20 md:pt-28">
+      <section className="wrap sec-top">
         <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4"><h2 data-rise className="h-lg">Su kem bán lẻ</h2><p className="max-w-[27rem] text-cocoa">Giá tính theo chiếc, đã gồm nhân. Khách Yêu chọn lẫn nhiều kiểu trong cùng một hộp.</p></div>
         <ul data-pop className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 lg:grid-cols-4">
           {toppings.map((t) => (
@@ -33,7 +33,7 @@ export default function Page() {
         </ul>
       </section>
 
-      <section className="wrap pt-18 md:pt-28">
+      <section className="wrap sec-top">
         <div className="grid overflow-hidden rounded-[2.25rem] bg-ink text-white lg:grid-cols-[1.2fr_1fr]">
           <div className="p-7 md:p-14">
             <h2 data-rise className="h-lg">Nhân bên trong</h2>
@@ -49,7 +49,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="wrap pt-18 md:pt-28">
+      <section className="wrap sec-top">
         <div className="flex flex-wrap items-end justify-between gap-5"><h2 data-rise className="h-lg">Uống kèm</h2><p className="max-w-[27rem] text-cocoa">Ảnh đồ uống là ảnh minh hoạ. Món có trong ngày, Khách Yêu hỏi Tiệm giúp nhé.</p></div>
         <ul data-pop className="mt-8 grid grid-cols-2 gap-x-3 gap-y-8 md:mt-10 md:gap-5 lg:grid-cols-4">
           {drinks.map((d) => (
@@ -63,7 +63,7 @@ export default function Page() {
 
       <PriceTable />
 
-      <section className="wrap pt-18 md:pt-28">
+      <section className="wrap sec-top">
         <div className="grid items-center gap-8 rounded-[2.25rem] bg-pink p-7 md:grid-cols-[1fr_1.1fr] md:p-14">
           <div><h2 data-rise className="h-lg">Mang su đi tặng</h2><p className="mt-4 max-w-[28rem]">Hộp bốn, sáu hoặc mười hai chiếc, viết chữ lên từng chiếc su và thắt ruy băng. Có hộp trái tim cho người thương.</p><Link href="/mau-banh?dong=hop" className="btn btn-ink mt-6">Xem hộp quà <Arrow className="size-5" /></Link></div>
           <div className="grid grid-cols-2 items-center gap-4"><Pic k="hop-su-6-chiec" alt="Hộp sáu chiếc su thắt ruy băng" sizes="(min-width:768px) 26vw, 42vw" className="h-auto w-full -rotate-2 rounded-card" /><Pic k="hop-tim-20-10" alt="Hộp trái tim đựng su hoa kem và cam sấy" sizes="(min-width:768px) 26vw, 42vw" className="mt-10 h-auto w-full rotate-2 rounded-card" /></div>

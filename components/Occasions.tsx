@@ -28,11 +28,11 @@ export function Occasions() {
     { scope: root },
   );
   return (
-    <section ref={root} className="wrap pt-18 md:pt-28">
+    <section ref={root} className="wrap sec-top">
       <h2 data-rise className="h-lg max-w-[15ch]">Dịp nào cũng có một chiếc bánh vừa ý</h2>
       <div className="mt-10 md:mt-14">
         {list.map((o, i) => (
-          <div key={o.key} className="sticky pb-5" style={{ top: `calc(5.6rem + ${i * 0.7}rem)` }}>
+          <div key={o.key} className="sticky pb-5 last:pb-0" style={{ top: `calc(5.6rem + ${i * 0.7}rem)` }}>
             <div className={`oc-card ${o.bg} grid items-center gap-7 overflow-hidden rounded-[2.25rem] p-6 pb-9 md:p-10 lg:min-h-[min(38rem,calc(100svh-9.5rem))] lg:grid-cols-[1fr_1.7fr] lg:gap-10 lg:pl-14`}>
               <div>
                 <h3 className="font-display text-[clamp(2.2rem,5.4vw,4.8rem)] leading-[1.02] font-extrabold tracking-tight">{o.title}</h3>

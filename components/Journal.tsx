@@ -19,7 +19,7 @@ export function PostCard({ p, wide }: { p: Post; wide?: boolean }) {
 export function Journal() {
   const [a, ...rest] = [posts[4], posts[0], posts[1], posts[3]];
   return (
-    <section className="wrap pt-18 md:pt-28">
+    <section className="wrap sec-top">
       <div className="flex flex-wrap items-end justify-between gap-5"><h2 data-rise className="h-lg max-w-[15ch]">Trước khi đặt, đọc nhanh vài mẹo</h2><Link href="/cam-nang" className="btn btn-line">Tất cả cẩm nang <Arrow className="size-5" /></Link></div>
       <div data-pop className="mt-8 grid gap-4 md:mt-12 md:gap-5 lg:grid-cols-2"><PostCard p={a} wide /><div className="grid gap-4 md:gap-5">{rest.map((p) => <PostCard key={p.slug} p={p} />)}</div></div>
     </section>

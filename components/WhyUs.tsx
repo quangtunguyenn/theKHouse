@@ -41,11 +41,13 @@ export function WhyUs({ top, bottom = '[--edge:var(--color-milk)]' }: { top?: st
   const root = useRef<HTMLElement>(null);
   useScene(
     () => {
-      const st = { trigger: '.why-puff', start: 'top 78%', end: 'top 14%', scrub: 0.6 };
+      // điện thoại: tách lớp ngay khi vừa ló lên, để không có khoảng trống giữa tiêu đề và chiếc su
+      const phone = window.innerWidth < 1024;
+      const st = { trigger: '.why-puff', start: phone ? 'top 100%' : 'top 78%', end: phone ? 'top 42%' : 'top 14%', scrub: 0.6 };
       gsap.utils.toArray<HTMLElement>('.why-layer').forEach((el, i) => {
         gsap.fromTo(el, { y: () => ((shut[i] - wide[i]) / 100) * el.parentElement!.offsetHeight, rotate: 0 }, { y: 0, rotate: i % 2 ? 2 : -2, ease: 'power1.inOut', scrollTrigger: { ...st, invalidateOnRefresh: true } });
       });
-      gsap.fromTo('.why-name', { opacity: 0, x: (_, el: HTMLElement) => (el.dataset.side === 'l' ? 30 : -30) }, { opacity: 1, x: 0, stagger: 0.12, ease: 'power2.out', scrollTrigger: { ...st, start: 'top 45%' } });
+      gsap.fromTo('.why-name', { opacity: 0, x: (_, el: HTMLElement) => (el.dataset.side === 'l' ? 30 : -30) }, { opacity: 1, x: 0, stagger: 0.12, ease: 'power2.out', scrollTrigger: { ...st, start: phone ? 'top 70%' : 'top 45%' } });
     },
     { scope: root },
   );
@@ -57,7 +59,7 @@ export function WhyUs({ top, bottom = '[--edge:var(--color-milk)]' }: { top?: st
     </li>
   );
   return (
-    <section ref={root} className="relative bg-blush pt-18 pb-20 md:pt-28 md:pb-32">
+    <section ref={root} className={`sec-in-bottom relative bg-blush ${top ? 'sec-in-top' : 'sec-top'}`}>
       <div className="wrap">
         <div className="text-center">
           <h2 data-rise className="h-lg mx-auto max-w-[17ch]">Vì sao Khách Yêu chọn The K House</h2>

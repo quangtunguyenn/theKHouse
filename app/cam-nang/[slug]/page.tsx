@@ -38,7 +38,7 @@ export default async function Page({ params }: Props) {
           <Link href={p.cta.href} className="btn btn-ink mt-10">{p.cta.label} <Arrow className="size-5" /></Link>
         </div>
       </article>
-      <section className="wrap pt-20 md:pt-28"><h2 data-rise className="h-lg">Đọc tiếp</h2><div data-pop className="mt-8 grid gap-4 md:gap-5 lg:grid-cols-2">{posts.filter((x) => x.slug !== p.slug).map((x) => <PostCard key={x.slug} p={x} />)}</div></section>
+      <section className="wrap sec-top"><h2 data-rise className="h-lg">Đọc tiếp</h2><div data-pop className="mt-8 grid gap-4 md:gap-5 lg:grid-cols-2">{posts.filter((x) => x.slug !== p.slug).map((x) => <PostCard key={x.slug} p={x} />)}</div></section>
     </>
   );
 }

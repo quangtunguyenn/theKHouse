@@ -46,7 +46,7 @@ export function Studio() {
   const chip = (on: boolean) => `min-h-12 rounded-full px-5 font-bold transition-colors ${on ? 'bg-ink text-white' : 'bg-white hover:bg-pink'}`;
 
   return (
-    <section ref={root} className="wrap pt-18 md:pt-28">
+    <section ref={root} className="wrap sec-top">
       <div className="grid items-center gap-10 rounded-[2.25rem] bg-blush p-5 pt-10 md:p-12 lg:grid-cols-[1fr_1.05fr] lg:gap-14 lg:p-16">
         <div>
           <h2 data-rise className="h-lg max-w-[13ch]">Khách Yêu tự xếp thử một chiếc</h2>

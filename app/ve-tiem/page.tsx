@@ -24,7 +24,7 @@ export default function Page() {
     <>
       <PageTop title="Chuyện của Tiệm" text="Trước đây là Bánh su kem Singapore, nay là The K House trên đường Huỳnh Văn Bánh." puffs={['face', 'almond-l', 'choco-white']} />
 
-      <section className="wrap pt-18 md:pt-28">
+      <section className="wrap sec-top">
         <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
           <div>
             <h2 data-rise className="h-lg max-w-[13ch]">Tên mới, lò bánh cũ</h2>
@@ -41,7 +41,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="wrap pt-18 pb-20 md:pt-28 md:pb-32">
+      <section className="wrap sec-top pb-(--sec)">
         <div className="flex flex-wrap items-end justify-between gap-5"><h2 data-rise className="h-lg max-w-[15ch]">Một chiếc bánh ra đời thế nào</h2><Link href="/mau-banh" className="btn btn-line">Xem mẫu bánh <Arrow className="size-5" /></Link></div>
         <ol data-pop className="mt-9 grid grid-cols-2 gap-x-3 gap-y-8 md:gap-5 lg:grid-cols-4">
           {make.map((m, i) => (
@@ -52,7 +52,7 @@ export default function Page() {
 
       <WhyUs top="[--edge:var(--color-milk)]" />
       <Teams />
-      <section className="wrap pt-18 md:pt-28">
+      <section className="wrap sec-top">
         <h2 data-rise className="h-lg mb-9 max-w-[16ch]">Người ta viết gì về Tiệm</h2>
         <Press />
         <p className="mt-9"><a href={site.facebook} target="_blank" rel="noopener noreferrer" className="link font-bold">Xem ảnh bánh mới nhất trên Facebook của Tiệm</a></p>

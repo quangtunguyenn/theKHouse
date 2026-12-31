@@ -18,7 +18,7 @@ export default function Page() {
   return (
     <>
       <PageTop title="Nhắn Tiệm một tiếng" text="Khách Yêu cần tư vấn mẫu, hỏi giá hay đặt gấp thì chọn cách nào tiện nhất." puffs={['cheese', 'heart-red', 'choco-almond-r']} />
-      <section className="wrap pt-20 md:pt-28">
+      <section className="wrap sec-top">
         <ul data-pop className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {ways.map(({ href, Icon, title, text, note }) => (
             <li key={title}>

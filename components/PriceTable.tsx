@@ -9,7 +9,7 @@ const pics: Record<Line, ImageKey> = { su: 'dan-su-heo-vang', hoa: 'bo-hoa-su-do
 
 export function PriceTable() {
   return (
-    <section id="bang-gia" className="wrap scroll-mt-24 pt-18 md:pt-28">
+    <section id="bang-gia" className="wrap scroll-mt-24 sec-top">
       <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4"><h2 data-rise className="h-lg max-w-[14ch]">Bảng giá bánh theo cỡ</h2><p className="max-w-[27rem] text-cocoa">Giá mẫu cơ bản, đã gồm đế, hộp và chữ viết. Mẫu vẽ nhiều chi tiết hoặc gắn hoa tươi được ghi giá riêng ở từng trang bánh.</p></div>
       <ul data-pop className="mt-9 grid gap-4 md:gap-5 lg:grid-cols-2">
         {(Object.keys(lines) as Line[]).map((l) => (

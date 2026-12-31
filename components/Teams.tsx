@@ -15,7 +15,7 @@ const good = ['Ghi tên từng người lên su hoặc bảng tên', 'Vẽ logo,
 
 export function Teams() {
   return (
-    <section className="wrap pt-18 md:pt-28">
+    <section className="wrap sec-top">
       <div className="rounded-[2.25rem] bg-[#d9ecc9] p-5 py-9 md:p-12">
         <div className="grid items-end gap-x-14 gap-y-6 lg:grid-cols-[1fr_1fr]">
           <h2 data-rise className="h-lg max-w-[15ch]">Công ty, lớp học cũng gọi Tiệm</h2>

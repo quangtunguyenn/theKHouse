@@ -20,7 +20,7 @@ export default function Page() {
     <>
       <PageTop title="Đặt bánh dễ như nhắn tin" text="Khách Yêu gửi phiếu trên web, gọi điện hoặc nhắn Zalo đều được. Tiệm luôn chốt giá và lịch trước khi vào bếp." puffs={['mango-r', 'pink-almond-l', 'heart-kiwi']} />
       <Steps title="Bốn bước là xong" />
-      <section className="wrap pt-18 md:pt-28">
+      <section className="wrap sec-top">
         <div className="grid items-center gap-8 rounded-[2.25rem] bg-cream p-5 md:p-12 lg:grid-cols-[1fr_1.25fr] lg:gap-16">
           <div data-iris className="overflow-hidden rounded-card"><Pic k="giay-gao-mau-don" alt="Bánh giấy gạo mẫu đơn trắng hồng được cầm trên tay" sizes="(min-width:1024px) 36vw, 90vw" className="h-auto w-full" /></div>
           <div className="p-2">

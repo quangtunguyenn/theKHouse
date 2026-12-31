@@ -41,7 +41,7 @@ export function CakeRows() {
     { scope: root },
   );
   return (
-    <section ref={root} className="relative overflow-hidden bg-butter pt-16 pb-24 md:pt-24 md:pb-32">
+    <section ref={root} className="relative overflow-hidden sec-top sec-in-bottom bg-butter">
       <div className="wrap flex flex-wrap items-end justify-between gap-6">
         <h2 data-rise className="h-lg max-w-[16ch]">Bánh thật, vừa rời Tiệm</h2>
         <Link href="/mau-banh" className="btn btn-ink">Xem tất cả mẫu <Arrow className="size-5" /></Link>

@@ -10,8 +10,8 @@ const row = ['heart-red', 'almond-l', 'choco-white', 'mango-l', 'spiral', 'orang
 
 export function Footer() {
   return (
-    <footer className="relative mt-[clamp(16rem,26vw,24rem)] bg-ink text-white">
-      <div aria-hidden="true" className="absolute inset-x-0 bottom-full">
+    <footer className="sec-top text-white">
+      <div aria-hidden="true">
         <Panda className="mx-auto -mb-[3.2%] block w-[clamp(9.5rem,17vw,15rem)]" />
         <div className="relative flex items-end justify-center overflow-hidden">
           {row.map((n, i) => (
@@ -19,6 +19,7 @@ export function Footer() {
           ))}
         </div>
       </div>
+      <div className="bg-ink">
       <div className="wrap pt-16 pb-28 md:pt-24 md:pb-12">
         <div className="grid items-end gap-8 lg:grid-cols-[1.5fr_1fr]">
           <h2 data-rise className="h-xl max-w-[14ch]">Hôm nay mình đặt bánh cho ai?</h2>
@@ -54,6 +55,7 @@ export function Footer() {
           </nav>
         </div>
         <p className="mt-12 pr-16 text-white/70 md:pr-0">© 2026 The K House - Su kem Singapore & Tea</p>
+      </div>
       </div>
     </footer>
   );

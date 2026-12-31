@@ -22,7 +22,7 @@ export function Press() {
 export function Feedback() {
   const [big, a, b] = notes;
   return (
-    <section className="relative mt-24 bg-cream pt-24 pb-24 md:mt-28 md:pt-36 md:pb-32">
+    <section className="sec-out sec-in-top sec-in-bottom relative bg-cream">
       <div className="scallop top-0 [--edge:var(--color-milk)]" />
       <div className="wrap">
         <div className="flex flex-wrap items-end justify-between gap-6">
@@ -36,8 +36,8 @@ export function Feedback() {
           </figure>
           <div className="grid content-between gap-10">
             {[a, b].map((n) => (
-              <figure key={n.image} className="grid items-center gap-5 sm:grid-cols-[1fr_1fr]">
-                <div data-iris className="overflow-hidden rounded-card"><Pic k={n.image} alt={n.from} sizes="(min-width:1024px) 22vw, 92vw" className="h-auto w-full" /></div>
+              <figure key={n.image} className="grid items-center gap-5 sm:grid-cols-[1fr_1fr] lg:grid-cols-[1.4fr_1fr]">
+                <div data-iris className="overflow-hidden rounded-card"><Pic k={n.image} alt={n.from} sizes="(min-width:1024px) 26vw, (min-width:640px) 46vw, 92vw" className="h-auto w-full" /></div>
                 <figcaption><p className="font-icing text-[1.6rem] leading-snug font-bold text-berry">{n.text}</p><p className="mt-2 text-cocoa">{n.from}</p></figcaption>
               </figure>
             ))}
